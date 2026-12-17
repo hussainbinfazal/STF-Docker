@@ -12,7 +12,7 @@ WORKDIR /usr/src/app
 # # =======================================================
 # FROM base AS development
 # ENV NODE_ENV=development
-# RUN npm install --silent
+RUN npm install --silent
 COPY . .
 # # Next.js dev server runs on 3000 by default
 EXPOSE 3000 
